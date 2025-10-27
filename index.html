@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Miss You, Kenyce 💙</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #cce7ff, #e6f7ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .slideshow-container {
+      width: 90%;
+      max-width: 800px;
+      height: 500px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      position: relative;
+      overflow: hidden;
+    }
+    .slide {
+      display: none;
+      text-align: center;
+      padding: 40px;
+      color: #004c80;
+      position: absolute;
+      inset: 0;
+      background-image: url('https://i.ibb.co/xDkYxd3/blue-teddy.png');
+      background-repeat: no-repeat;
+      background-position: bottom right;
+      background-size: 180px;
+    }
+    .active {
+      display: block;
+      animation: fade 1s ease-in-out;
+    }
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 20px;
+      color: #003366;
+    }
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+    .controls {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 15px;
+    }
+    button {
+      background: #4aa3ff;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #007bff;
+    }
+  </style>
+</head>
+<body>
+  <div class="slideshow-container">
+    <div class="slide active">
+      <h1>I Miss You, Kenyce 💙</h1>
+      <p>Every day without you feels a little quieter, a little emptier. I miss your smile, your laugh, and your warm energy that makes everything brighter.</p>
+    </div>
+    <div class="slide">
+      <h1>Thinking About You</h1>
+      <p>I catch myself thinking about you at random moments — your voice, your eyes, your hugs. You’re always on my mind, even when I’m trying not to think.</p>
+    </div>
+    <div class="slide">
+      <h1>My Heart Feels Empty</h1>
+      <p>When you’re not around, it’s like the world loses a bit of its color. Everything reminds me of you, and it makes me miss you even more.</p>
+    </div>
+    <div class="slide">
+      <h1>Wish You Were Here</h1>
+      <p>I wish you were here beside me right now — laughing, talking, or just sitting in silence. That would mean everything to me.</p>
+    </div>
+    <div class="slide">
+      <h1>Every Moment Feels Longer</h1>
+      <p>Each second away from you stretches like forever. I can’t wait for the day when I see you again and hold you close.</p>
+    </div>
+    <div class="slide">
+      <h1>You’re My Favorite Person</h1>
+      <p>There’s no one like you, Kenyce. You’re my peace, my joy, and my favorite person in the entire world.</p>
+    </div>
+    <div class="slide">
+      <h1>Memories of Us</h1>
+      <p>Every memory with you replays in my mind like the sweetest slideshow — your laughter, your smile, the moments we shared.</p>
+    </div>
+    <div class="slide">
+      <h1>Even the Distance Can’t Stop Love</h1>
+      <p>No matter how far we are, my heart always finds its way back to you. You’re my forever thought, every single day.</p>
+    </div>
+    <div class="slide">
+      <h1>Love You So Much 💙</h1>
+      <p>Every word I say, every song I hear, reminds me how deeply I love you, and how much I miss you.</p>
+    </div>
+    <div class="slide">
+      <h1>Can’t Wait to See You Again 💞</h1>
+      <p>Until I see you again, just know you’re always in my heart — every beat whispering, “I miss you, Kenyce.”</p>
+    </div>
+
+    <div class="controls">
+      <button onclick="prevSlide()">← Prev</button>
+      <button onclick="nextSlide()">Next →</button>
+    </div>
+  </div>
+
+  <script>
+    let slides = document.querySelectorAll('.slide');
+    let current = 0;
+    function showSlide(i) {
+      slides[current].classList.remove('active');
+      current = (i + slides.length) % slides.length;
+      slides[current].classList.add('active');
+    }
+    function nextSlide() { showSlide(current + 1); }
+    function prevSlide() { showSlide(current - 1); }
+    setInterval(nextSlide, 5000);
+  </script>
+</body>
+</html>
